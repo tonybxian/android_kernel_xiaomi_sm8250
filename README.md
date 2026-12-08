@@ -50,6 +50,7 @@ Below are some of the key features:
 13. [reflex](https://github.com/firelzrd/reflex) cpufreq governor (v0.4.0), built-in as an available option, not default (`CONFIG_CPU_FREQ_GOV_REFLEX=y`); default governor is stock schedutil (`CONFIG_CPU_FREQ_DEFAULT_GOV_SCHEDUTIL=y`)
 14. [ADIOS](https://github.com/firelzrd/adios) (Adaptive Deadline I/O Scheduler, v3.3.0), set as the default MQ I/O scheduler (`CONFIG_MQ_IOSCHED_DEFAULT_ADIOS=y`)
 15. [LZ4KDR](https://github.com/firelzrd/zram-ir) (speed-tuned LZ4KD derivative, v1.3) compression for zRAM, available via crypto API (`CONFIG_CRYPTO_LZ4KDR=y`) — not the default compressor
+16. [VPNHide Next](https://github.com/soranerai/vpnhide_next_backend) in-tree driver, hides defined interfaces from the network stack (socket, netlink, route, fib, bpf hooks), enabling VPN/connection-drop protection — enabled (`CONFIG_VPNHIDE=y`) for both AOSP and MIUI builds
 
 ---
 
